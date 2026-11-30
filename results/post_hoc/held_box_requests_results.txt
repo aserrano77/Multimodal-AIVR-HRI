@@ -1,0 +1,6 @@
+All participants with two valid rounds per condition: N=50, median C11-C10 = +18.8 s, Wilcoxon W = 231.0, p = 4.2e-05, r = 0.64
+Affected participants in that set: 13 (27 events)
+Excluding affected participants: N=37, median C11-C10 = +18.4 s, Wilcoxon W = 112.0, p = 0.00015, r = 0.68
+Spearman, events per participant vs C11-C10 time cost: rho = 0.02, p = 0.88
+Events: 32; preceded by a voice command at the same Unity timestamp: 32; deferral rule applied: 32; requested box = held box: 32; intent resolved: 32; voice command rejected: 0; box deposited afterwards: 32
+Time from event to deposit: median 6.6 s (range 0.9-14.3 s)

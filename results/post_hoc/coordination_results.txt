@@ -1,0 +1,9 @@
+Participants with two valid rounds in C10 and C11: 53; rounds: 212
+Check against consolidated round duration: max abs difference = 0.0006 s
+Check: participant deposits equal consolidated zone-route boxes in 212 of 212 rounds
+robot_busy_share: C10 median 0.916 | C11 median 0.962 | median diff +0.025 | Wilcoxon W = 252.0, p = 4.07e-05, N = 53
+robot_idle_s: C10 median 3.235 | C11 median 2.834 | median diff -0.640 | Wilcoxon W = 485.0, p = 0.0413, N = 53
+human_deposits: C10 median 2.500 | C11 median 1.000 | median diff -1.000 | Wilcoxon W = 107.0, p = 1.47e-05, N = 53
+human_last_dep_s: C10 median 37.056 | C11 median 28.695 | median diff -3.215 | Wilcoxon W = 332.0, p = 0.00527, N = 53
+final_wait_s: C10 median 4.768 | C11 median 41.957 | median diff +18.147 | Wilcoxon W = 172.0, p = 7e-06, N = 53
+robot_last: C10 median 0.500 | C11 median 1.000 | median diff +0.000 | Wilcoxon W = 91.0, p = 0.00058, N = 53

@@ -15,4 +15,5 @@ Aggregated results produced by the scripts in [`analysis/`](../analysis). Variab
 | `voice_rejections.csv` | Rejected voice inputs by reason, processed inputs, rounds and participants without processed input |
 | `comment_themes.csv` | Themes of the optional free-text comments, with their definitions and the number of participants who mentioned each (coded inductively by the first author; a comment can contain several themes) |
 | `power_analysis.csv` | A priori power analysis and power of the equivalence test |
-| `figures/` | Figures 3-5 of the article (PDF and PNG) |
+| `post_hoc/` | Aggregated outputs of the post hoc analyses in [`analysis/post_hoc/`](../analysis/post_hoc) (Section 5.6 of the article) |
+| `figures/` | Figures 3-6 of the article (PDF and PNG); Figures 5 and 6 are produced by [`analysis/post_hoc/figures_post_hoc.py`](../analysis/post_hoc/figures_post_hoc.py) |

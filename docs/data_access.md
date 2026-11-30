@@ -19,7 +19,7 @@ To minimize the risk of re-identification in a small sample, participants were i
 
 - **Voice recordings and their transcripts**, because a voice can identify a speaker. They will be deleted at the end of their retention period.
 - **Free-text comments** of the questionnaire. Participants were told that only aggregated results would be published, so the article reports them as themes with participant counts ([`results/comment_themes.csv`](../results/comment_themes.csv)).
-- **Raw session logs** (event streams and session manifests). The code that derives the round-level metrics from them is in [`analysis/log_processing/`](../analysis/log_processing).
+- **Raw session logs** (event streams and session manifests). The code that derives the round-level metrics from them is in [`analysis/log_processing/`](../analysis/log_processing), and the post hoc analyses that read them directly are in [`analysis/post_hoc/`](../analysis/post_hoc).
 
 ## What can be checked without the data
 

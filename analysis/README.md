@@ -5,7 +5,8 @@
 | [`analysis.py`](analysis.py) | Confirmatory tests (H1-H3, RQ1), exploratory comparisons and sensitivity analyses: assumption checks, Friedman / repeated-measures ANOVA, Wilcoxon contrasts with Holm correction, rank-biserial correlations and Kendall's W with bootstrap intervals, TOST, McNemar, Spearman correlations, mixed models and GEE | `results.json`, `run_log.txt`, `run_meta.json` |
 | [`descriptives.py`](descriptives.py) | Sample, participant characteristics, descriptive statistics by condition (Tables 2 and 3), voice items, final preference with Wilson intervals, robot operation and voice rejection totals | `sample.csv`, `participants_summary.csv`, `descriptives_by_condition.csv`, `preference.csv`, `robot_operation_totals.csv`, `voice_rejections.csv` |
 | [`power_analysis.py`](power_analysis.py) | A priori power analysis and power of the equivalence test | `power_analysis.csv` |
-| [`figures.py`](figures.py) | Figures 3, 4 and 5 | `figures/` |
+| [`figures.py`](figures.py) | Figures 3 and 4 (and the first version of Figure 5) | `figures/` |
+| [`post_hoc/`](post_hoc) | Post hoc analyses (Section 5.6) and Figures 5 and 6; see [`post_hoc/README.md`](post_hoc/README.md) | `post_hoc/`, `figures/` |
 | [`log_processing/`](log_processing) | Derivation of round-level metrics from the raw session logs (not shared) | — |
 
 The decision rules are documented at the top of `analysis.py` and in the Method section of the article. The bootstrap uses a fixed seed and 10,000 resamples, so the results are reproducible exactly; `analysis.py` takes about three minutes.

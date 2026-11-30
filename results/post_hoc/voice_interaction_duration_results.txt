@@ -1,0 +1,9 @@
+Voice inputs in valid C11 rounds: 469; with ASR timing: 469; with spoken feedback: 465
+speech_s: median 2.48 s (IQR 1.60-3.27), mean 2.48 s
+asr_s: median 0.45 s (IQR 0.34-0.59), mean 0.47 s
+feedback_s: median 5.60 s (IQR 4.39-5.62), mean 4.99 s
+interaction_s: median 8.08 s (IQR 7.23-8.83), mean 7.94 s
+Executed box commands: 60; robot task started for 29; delay from command to task start: median 0.00 s (IQR 0.00-5.27), max 11.2 s
+Interaction time per C11 round (participants with two valid C10 and C11 rounds, N = 53): median 32.9 s, mean 34.7 s, max 131.5 s
+Median C11 - C10 time cost in the same set: +17.0 s
+Spearman, interaction time per round vs C11 - C10 time cost: rho = 0.36, p = 0.009, N = 53

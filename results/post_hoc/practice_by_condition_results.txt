@@ -1,0 +1,18 @@
+Valid rounds: 338; participants: 58
+Main-effects model (REML), time ratios:
+  C(condition, Treatment('C00'))[T.C10]: ratio 0.57, p = 2.94e-31
+  C(condition, Treatment('C00'))[T.C11]: ratio 0.77, p = 4.1e-08
+  C(position)[T.2]: ratio 0.77, p = 5.07e-08
+  C(position)[T.3]: ratio 0.70, p = 6.33e-14
+  C(round)[T.2]: ratio 0.87, p = 0.000259
+Condition x position interaction, likelihood-ratio test (ML): chi2(4) = 17.61, p = 0.001
+Predicted round time (s, first round of the condition) by condition and position:
+  Position 1: C00 130.9, C10 66.4, C11 77.3
+  Position 2: C00 88.7, C10 54.6, C11 65.2
+  Position 3: C00 71.7, C10 43.8, C11 75.1
+  Position 1: predicted time ratio C11/C10 = 1.16, C10/C00 = 0.51
+  Position 2: predicted time ratio C11/C10 = 1.19, C10/C00 = 0.62
+  Position 3: predicted time ratio C11/C10 = 1.71, C10/C00 = 0.61
+C11 - C10 time (participants with two valid rounds in every condition), first condition C00: median +11.1 s, n = 16
+C11 - C10 time (participants with two valid rounds in every condition), first condition C10: median +17.0 s, n = 19
+C11 - C10 time (participants with two valid rounds in every condition), first condition C11: median +32.3 s, n = 15

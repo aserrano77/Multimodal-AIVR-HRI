@@ -1,0 +1,11 @@
+voice_correspondence_status in C11: {'observed': 50, 'not_applicable_98': 7}
+H3 TOST, all participants: N = 57, mean diff = +2.22 (SD 17.18), dz = 0.13, bounds = +/-8.59 points, 90% CI [-1.58, 6.03], p_lower = 1.14e-06, p_upper = 0.00263, equivalent = True
+H3 TOST, only participants who tried voice: N = 50, mean diff = +2.50 (SD 17.80), dz = 0.14, bounds = +/-8.90 points, 90% CI [-1.72, 6.72], p_lower = 3.38e-06, p_upper = 0.00562, equivalent = True
+  Wilcoxon C11 vs C10 (tried voice): W = 500.0, p = 0.498
+SEQ C11 vs C10 (tried voice): median diff = +0.0, W = 143.5, p = 0.099, N = 50
+NASA-TLX C11 - C10 by later: C10 median +1.25 (n = 26), C11 median +0.83 (n = 31); Mann-Whitney U = 425.0, p = 0.730
+NASA-TLX C11 - C10 by adjacent: True median +0.83 (n = 39), False median -2.50 (n = 18); Mann-Whitney U = 407.5, p = 0.336
+SEQ C11 - C10 by later: C10 median +0.00 (n = 26), C11 median +0.00 (n = 31); Mann-Whitney U = 414.5, p = 0.852
+SEQ C11 - C10 by adjacent: True median +0.00 (n = 39), False median -0.50 (n = 18); Mann-Whitney U = 438.0, p = 0.117
+H3 TOST when C10 came later: N = 26, mean diff = +0.32 (SD 13.31), dz = 0.02, bounds = +/-6.66 points, 90% CI [-4.14, 4.78], p_lower = 0.00379, p_upper = 0.0076, equivalent = True
+H3 TOST when C11 came later: N = 31, mean diff = +3.82 (SD 19.94), dz = 0.19, bounds = +/-9.97 points, 90% CI [-2.26, 9.90], p_lower = 7.06e-05, p_upper = 0.0436, equivalent = True

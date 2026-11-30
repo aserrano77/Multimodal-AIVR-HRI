@@ -1,0 +1,20 @@
+All C11 voice inputs: 477; accepted: 111; executed box commands: 60 (for the box already carried: 32; reallocations: 28); accepted stop/resume: 51
+Reasons: {"normalization_not_executable_Unrecognized": 180, "unsupported_operational_intent_Pick": 71, "submitted_pick_and_place": 60, "no_valid_deposit_slot": 37, "no_stopped_task_to_resume": 21, "normalization_not_executable_Ambiguous": 17, "active_task_cancelled_by_voice_stop": 15, "voice_stop_latched_pick_and_place_rejected": 13, "pre_pick_task_restored": 11, "safe_stop_with_held_object": 11, "holding_place_task_continued": 11, "mapping_not_executable_Incomplete": 9, "mapping_not_executable_NotMapped": 5, "mapped_intent_without_executable_bridge_task_NearestAmbiguity": 4, "voice_target_not_selectable_Excluded": 4, "requested_object_not_available": 3, "mapping_not_executable_Ambiguous": 2, "already_stopped_idempotent_noop": 1, "no_active_task_to_cancel": 1, "stop_latch_released_without_stopped_task": 1}
+Participants with two valid C10 and C11 rounds: 53; with no voice input in valid C11 rounds: 8
+d_share ~ inputs (N with work split): rho = 0.16, p = 0.261, N = 53
+d_share ~ accepted (N with work split): rho = 0.01, p = 0.964, N = 53
+d_share ~ rejected (N with work split): rho = 0.14, p = 0.316, N = 53
+d_share ~ box_exec (N with work split): rho = 0.18, p = 0.207, N = 53
+d_share ~ box_realloc (N with work split): rho = 0.25, p = 0.075, N = 53
+d_share ~ stop_resume_acc (N with work split): rho = -0.26, p = 0.058, N = 53
+d_time ~ inputs (N = 50 set of the article): rho = 0.41, p = 0.003, N = 50
+d_time ~ accepted (N = 50 set of the article): rho = 0.31, p = 0.029, N = 50
+d_time ~ rejected (N = 50 set of the article): rho = 0.32, p = 0.025, N = 50
+d_time ~ box_exec (N = 50 set of the article): rho = 0.16, p = 0.279, N = 50
+d_time ~ box_realloc (N = 50 set of the article): rho = 0.21, p = 0.153, N = 50
+d_time ~ stop_resume_acc (N = 50 set of the article): rho = 0.30, p = 0.032, N = 50
+no voice input: n = 8; d_share median = +0.15 (n = 8); d_time median = +10.6 s (n = 8); Wilcoxon d_share vs 0: W = 1.5, p = 0.094; Wilcoxon d_time vs 0: W = 4.0, p = 0.055
+inputs but no executed box command: n = 26; d_share median = +0.10 (n = 26); d_time median = +17.7 s (n = 26); Wilcoxon d_share vs 0: W = 29.0, p = 0.008; Wilcoxon d_time vs 0: W = 84.0, p = 0.019
+at least one executed box command: n = 19; d_share median = +0.30 (n = 19); d_time median = +26.6 s (n = 19); Wilcoxon d_share vs 0: W = 19.5, p = 0.004; Wilcoxon d_time vs 0: W = 29.0, p = 0.006
+at least one reallocation: n = 13; d_share median = +0.30 (n = 13); d_time median = +31.5 s (n = 13); Wilcoxon d_share vs 0: W = 2.0, p = 0.001; Wilcoxon d_time vs 0: W = 14.0, p = 0.027
+no reallocation: n = 40; d_share median = +0.10 (n = 40); d_time median = +16.9 s (n = 40); Wilcoxon d_share vs 0: W = 78.5, p = 0.001; Wilcoxon d_time vs 0: W = 170.0, p = 0.001

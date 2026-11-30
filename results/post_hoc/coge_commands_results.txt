@@ -1,0 +1,15 @@
+Processed voice inputs in valid C11 rounds: 477; accepted: 111; rejected: 366
+Inputs beginning with 'coge': 104 (21.8%); participants: 27; executed: 0
+  by routing reason: {"unsupported_operational_intent_Pick": 71, "normalization_not_executable_Unrecognized": 12, "normalization_not_executable_Ambiguous": 11, "mapping_not_executable_Incomplete": 7, "mapped_intent_without_executable_bridge_task_NearestAmbiguity": 3}
+Pick-only (unsupported_operational_intent_Pick): 71; naming a destination: 48 (16 participants); all begin with 'coge': True
+  robot feedback received: {"Comando recibido.": 71}
+Inputs mentioning 'mas cercana': 13; participants: 7; executed: 0
+  with 'a mi'/'a ti': 5; feedback: {"No he entendido la orden. Repite el comando indicando la caja y el destino.": 5}
+  by routing reason: {"mapping_not_executable_Incomplete": 7, "mapped_intent_without_executable_bridge_task_NearestAmbiguity": 4, "mapping_not_executable_NotMapped": 2}
+  feedback received: {"No he entendido la orden. Repite el comando indicando la caja y el destino.": 7, "¿Más cercana a ti o más cercana a mí?": 4, "No encuentro la caja A.": 2}
+Rejection rate without 'coge' inputs: 262/373 = 70.2%
+Participants who used 'coge' and also had at least one executed 'lleva' command: 5 of 27
+Spearman, pick_only inputs per participant vs C11 - C10 time cost: rho = -0.02, p = 0.869, N = 50
+Spearman, coge inputs per participant vs C11 - C10 time cost: rho = 0.06, p = 0.696, N = 50
+Spearman, share of pick-only inputs vs time cost (participants with voice input): rho = -0.23, p = 0.142, N = 42
+Median time cost by any pick-only input: {"size": {"false": 31, "true": 19}, "median": {"false": 18.4, "true": 19.4}}

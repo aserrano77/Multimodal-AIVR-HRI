@@ -1,0 +1,5 @@
+Scene final_scene.unity, AutonomousRobotAdapter._maxLinearSpeed: 0.7
+Scene final_scene.unity, AutonomousRobotAdapter._maxAngularSpeed: 1.5
+Scene final_scene.unity, continuous move provider m_MoveSpeed (participant joystick locomotion): 1.2 m/s
+Observed robot linear speed while following a path (58 sessions, 46745 samples at ~4 Hz): median 0.55 m/s, 90th percentile 0.71 m/s, 99th percentile 0.74 m/s
+Unity time / wall-clock time between consecutive samples (169486 intervals, pauses with Time.timeScale = 0 excluded): median 1.000, 1st percentile 0.964, share of intervals below 0.9: 0.0032

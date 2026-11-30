@@ -2,7 +2,7 @@
 
 This repository contains the experimental platform, analysis code, aggregated results and study materials of the article:
 
-> Serrano, A., & Banegas-Luna, A. J. *Does voice supervision add value to an autonomous robot co-worker? A within-subjects virtual reality study of package sorting.* Manuscript under review.
+> Serrano, A., & Banegas-Luna, A. J. *Does closed-vocabulary voice supervision add value to an autonomous robot co-worker? A within-subjects virtual reality study of package sorting.* Manuscript under review.
 
 In the study, 58 participants sorted packages in a virtual warehouse (Meta Quest 3) under three conditions, in counterbalanced order:
 
@@ -38,6 +38,8 @@ The scripts in `platform/Assets/Scripts` are those of the application build used
 ## Analysis
 
 The scripts in [`analysis/`](analysis) reproduce the results reported in the article: [`analysis.py`](analysis/analysis.py) (confirmatory, exploratory and sensitivity analyses), [`descriptives.py`](analysis/descriptives.py), [`power_analysis.py`](analysis/power_analysis.py) and [`figures.py`](analysis/figures.py). Their outputs are in [`results/`](results). Instructions are in [`analysis/README.md`](analysis/README.md).
+
+The post hoc analyses of the article (Section 5.6), which were not planned before data collection, and the script of Figures 5 and 6 are in [`analysis/post_hoc/`](analysis/post_hoc), with their aggregated outputs in [`results/post_hoc/`](results/post_hoc).
 
 ## Data availability
 
